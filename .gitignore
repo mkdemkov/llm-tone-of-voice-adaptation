@@ -1,0 +1,33 @@
+# Safety-first allowlist: root files are private unless explicitly approved.
+/*
+!/.gitignore
+!/README.md
+!/README_eng.md
+!/requirements.txt
+!/requirements-lock.txt
+!/requirements-colab-lock.txt
+!/.env.example
+!/LICENSE
+!/project_data_preparation.ipynb
+!/prompting_and_evaluation.ipynb
+!/03_QLoRA_Fine_Tuning.ipynb
+!/test_eval.ipynb
+# Explicitly add reviewed aggregate figures/tables only, for example:
+!/results/
+/results/*
+!/results/hypothesis_tests_v1.csv
+!/results/final_test_results_v1.csv
+!/results/hypothesis_forest_plot_v1.png
+# No nested caches, secrets, or model weights.
+**/.ipynb_checkpoints/
+**/__pycache__/
+**/.env
+**/.env.*
+!/.env.example
+**/*.safetensors
+**/*.bin
+**/*.pt
+**/*.pth
+**/*.npy
+**/*.npz
+**/*.jsonl
