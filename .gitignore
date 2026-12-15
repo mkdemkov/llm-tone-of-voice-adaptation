@@ -31,3 +31,6 @@
 **/*.npy
 **/*.npz
 **/*.jsonl
+!01_Data_Preparation.ipynb
+!02_Prompting_And_Evaluation.ipynb
+!04_Test_Eval.ipynb
